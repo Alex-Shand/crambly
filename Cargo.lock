@@ -111,7 +111,7 @@ dependencies = [
 [[package]]
 name = "pratt"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/pratt.git#642de62792bdd0312096c5b735dd1f3248846fca"
+source = "git+https://github.com/Alex-Shand/pratt.git#1abd62cabcb57b6caab571204f4efa56a21e4391"
 dependencies = [
  "do_while",
  "pratt_derive",
@@ -122,7 +122,7 @@ dependencies = [
 [[package]]
 name = "pratt_derive"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/pratt.git#642de62792bdd0312096c5b735dd1f3248846fca"
+source = "git+https://github.com/Alex-Shand/pratt.git#1abd62cabcb57b6caab571204f4efa56a21e4391"
 dependencies = [
  "proc",
 ]
@@ -268,7 +268,7 @@ dependencies = [
 [[package]]
 name = "span"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/span.git#ab72b68996276669d6977afb020780bee7b249dc"
+source = "git+https://github.com/Alex-Shand/span.git#226899a3933cc75a1d399b6e82156364dc3618f2"
 dependencies = [
  "itertools",
  "owned_chars",
