@@ -111,7 +111,7 @@ dependencies = [
 [[package]]
 name = "pratt"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/pratt.git#1abd62cabcb57b6caab571204f4efa56a21e4391"
+source = "git+https://github.com/Alex-Shand/pratt.git#b4974255ebe104afe31c6b48f0c5072866b266f4"
 dependencies = [
  "do_while",
  "pratt_derive",
@@ -122,7 +122,7 @@ dependencies = [
 [[package]]
 name = "pratt_derive"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/pratt.git#1abd62cabcb57b6caab571204f4efa56a21e4391"
+source = "git+https://github.com/Alex-Shand/pratt.git#b4974255ebe104afe31c6b48f0c5072866b266f4"
 dependencies = [
  "proc",
 ]
