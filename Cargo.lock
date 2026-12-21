@@ -86,9 +86,9 @@ dependencies = [
 
 [[package]]
 name = "itertools"
-version = "0.15.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
@@ -111,7 +111,7 @@ dependencies = [
 [[package]]
 name = "pratt"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/pratt.git#b4974255ebe104afe31c6b48f0c5072866b266f4"
+source = "git+https://github.com/Alex-Shand/pratt.git#28c9c07a90b1d27eb8b0bfb147f1aca4f1e6eb83"
 dependencies = [
  "do_while",
  "pratt_derive",
@@ -122,7 +122,7 @@ dependencies = [
 [[package]]
 name = "pratt_derive"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/pratt.git#b4974255ebe104afe31c6b48f0c5072866b266f4"
+source = "git+https://github.com/Alex-Shand/pratt.git#28c9c07a90b1d27eb8b0bfb147f1aca4f1e6eb83"
 dependencies = [
  "proc",
 ]
@@ -268,7 +268,7 @@ dependencies = [
 [[package]]
 name = "span"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/span.git#226899a3933cc75a1d399b6e82156364dc3618f2"
+source = "git+https://github.com/Alex-Shand/span.git#20fa585982396856ee7e957096767fe155dc2fd9"
 dependencies = [
  "itertools",
  "owned_chars",
